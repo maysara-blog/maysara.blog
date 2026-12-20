@@ -3,4 +3,6 @@ github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800/go.mod h1:P5GGyhdx
 github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000/go.mod h1:mFberT6ZtcchrsDtfvJM7aAH2bDKLdOnruUHl0hlapI=
 github.com/maysara-elshewehy/ghost-theme v0.0.0-20261220105843-fd1282d753e3 h1:w/WRgJvfrlcg6dcJTK/bqAZmyRdAChBS5X/DA5YYnSQ=
 github.com/maysara-elshewehy/ghost-theme v0.0.0-20261220105843-fd1282d753e3/go.mod h1:57oavVXxSnmBP6JrBGVqHbNrBxxasekLU1lFy5EhsNY=
+github.com/maysara-elshewehy/ghost-theme v0.0.0-20261220111129-2c76ff700f91 h1:VlzeVW9WHMHzElb6eubOH/Xv0grWORxGUJachIB4ejQ=
+github.com/maysara-elshewehy/ghost-theme v0.0.0-20261220111129-2c76ff700f91/go.mod h1:57oavVXxSnmBP6JrBGVqHbNrBxxasekLU1lFy5EhsNY=
 github.com/twbs/bootstrap v5.3.8+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=

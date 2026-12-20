@@ -1,0 +1,25 @@
+# Hugo (generated output: never tracked)
+/public/
+/resources/
+/assets/jsconfig.json
+*.lock
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# dependencies
+node_modules/
+
+# local drafts and notes (not part of the site)
+_/

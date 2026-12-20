@@ -1,0 +1,115 @@
+# Maysara Blog: Hugo configuration.
+# Order: site, language, theme, markup, menus, params, build.
+
+baseURL = "https://maysara.blog/"
+title = "Maysara Blog"
+languageCode = "en-us"
+defaultContentLanguage = "en-us"
+enableEmoji = true
+
+# Theme: Hugo module, not a copy. Local preview: see README (HUGO_MODULE_REPLACEMENTS).
+[module]
+  [[module.imports]]
+    path = "github.com/maysara-elshewehy/ghost-theme"
+    disable = false
+  [[module.imports]]
+    path = "github.com/gohugoio/hugo-mod-bootstrap-scss/v5"
+    disable = false
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+############################## English language ################################
+[Languages.en-us]
+  languageName = "English"
+  languageCode = "en-us"
+  contentDir = "content/en"
+  weight = 1
+
+  [Languages.en-us.menu]
+  [[Languages.en-us.menu.main]]
+    pageRef="/"
+    name = 'Home'
+    url = '/'
+    weight = 10
+  [[Languages.en-us.menu.main]]
+    pageRef="posts"
+    name = 'Posts'
+    url = '/posts/'
+    weight = 20
+  [[Languages.en-us.menu.main]]
+    pageRef="history"
+    name = 'History'
+    url = '/history/'
+    weight = 30
+
+[Languages.en-us.params]
+  sitename = "Maysara Blog"
+  description = "A blog by Maysara"
+  dateFormat = "2 Jan 2006"
+  recentPostsTitle = "Recent Posts"   # home page strings (were in the old theme's i18n)
+  seeAllPostsText  = "See all posts"
+  supportURL = "/support-my-work/"   # heart button in the header (was the ":)" menu link)
+  blogMode = true    # ghost-theme: blog home, posts list, header and blog.css (see the theme README)
+  arabic = true      # ghost-theme: RTL + Noto Sans Arabic for posts with params.lang = "ar"
+  blogSection = "posts"
+  brand = "red"   # ghost-theme colour option (green by default)
+
+  # ghost-theme: social is a map (github, twitter, bluesky, instagram, rss).
+  [Languages.en-us.params.social]
+    github = "maysara-elshewehy"
+    twitter = "maysara_dev"
+
+  # ghost-theme: docs-style options (see the Mine site's hugo.toml).
+  [Languages.en-us.params.docs]
+    title           = "Maysara Blog"
+    darkMode        = true
+    prism           = true        # theme code highlighting + ghost sections
+    prismTheme      = "mine-dark"
+    themeColor      = "black"
+    sidebarIcons    = false
+    breadcrumbs     = false
+    backToTop       = true
+    toc             = true
+    tocMobile       = true
+    scrollSpy       = true
+    lastMod         = false
+    editPage        = false
+
+  [Languages.en-us.params.author]
+    name = "Maysara"
+    email = "maysara.elshewehy@gmail.com"
+    intro = "Maysara"
+    description = "Developer with a philosopher's mind and an artist's eye, just enough ADHD to start everything, and enough OCPD to finish it perfectly."
+
+# Home page icon links (old theme's [[params.social]] list; icon: github, twitter, mail or mine).
+[[Languages.en-us.params.socialLinks]]
+  name = "GitHub"
+  icon = "github"
+  url = "https://github.com/maysara-elshewehy"
+
+[[Languages.en-us.params.socialLinks]]
+  name = "X"
+  icon = "twitter"
+  url = "https://x.com/maysara_dev"
+
+[[Languages.en-us.params.socialLinks]]
+  name = "Email"
+  icon = "mail"
+  url = "mailto:maysara.elshewehy@gmail.com"
+
+[[Languages.en-us.params.socialLinks]]
+  name = "Mine Language"
+  icon = "mine"
+  url = "https://minelang.org"
+
+# Home, posts and pages use the theme blog layouts (layouts/blog).
+[[cascade]]
+  type = "blog"
+  [cascade.target]
+    path = "{/,/_index,/posts,/posts/**,/history,/support-my-work,/sponsor}"
